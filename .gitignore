@@ -1,0 +1,9 @@
+# build
+/bin/
+/tmp/
+
+# env
+.env
+
+# ide
+.idea/
